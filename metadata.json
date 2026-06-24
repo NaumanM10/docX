@@ -1,0 +1,6 @@
+{
+  "name": "docX",
+  "description": "Premium full-stack PDF toolsuite for merging, splitting, compressing, and converting PDFs with robust user dashboards, billing, and admin insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

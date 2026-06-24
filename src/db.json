@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "email": "admin@docx.com",
+      "password": "Dx_#Admin_!S3cur3_2026_9x",
+      "isAdmin": true,
+      "plan": "pro",
+      "dailyUsageLimit": 1000,
+      "usageToday": 0,
+      "usageCount": 12,
+      "stripeCustomerId": "cus_admin123",
+      "createdAt": "2026-06-01T00:00:00.000Z"
+    },
+    {
+      "id": "u2",
+      "email": "user@docx.com",
+      "password": "user123",
+      "isAdmin": false,
+      "plan": "free",
+      "dailyUsageLimit": 5,
+      "usageToday": 2,
+      "usageCount": 8,
+      "stripeCustomerId": "cus_user123",
+      "createdAt": "2026-06-15T12:00:00.000Z"
+    }
+  ],
+  "usageLogs": [
+    {
+      "id": "l1",
+      "userId": "u2",
+      "userEmail": "user@docx.com",
+      "action": "merge",
+      "timestamp": "2026-06-23T10:14:00.000Z",
+      "fileName": "merged_invoice.pdf",
+      "fileSize": 142030
+    },
+    {
+      "id": "l2",
+      "userId": "u2",
+      "userEmail": "user@docx.com",
+      "action": "compress",
+      "timestamp": "2026-06-23T14:25:00.000Z",
+      "fileName": "annual_report_compressed.pdf",
+      "fileSize": 1204020
+    },
+    {
+      "id": "l3",
+      "userId": "u1",
+      "userEmail": "admin@docx.com",
+      "action": "pdf-to-image",
+      "timestamp": "2026-06-24T01:30:00.000Z",
+      "fileName": "presentation_page1.png",
+      "fileSize": 850400
+    }
+  ],
+  "settings": {
+    "freeTierLimit": 5,
+    "proTierLimit": 1000,
+    "proPrice": 2
+  }
+}
